@@ -1,19 +1,18 @@
 {
   "$GMObject":"",
-  "%Name":"oP_Character",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"oJohnBrick",
+  "eventList":[],
   "managed":true,
-  "name":"oP_Character",
+  "name":"oJohnBrick",
   "overriddenProperties":[],
   "parent":{
     "name":"ThereWasOnlyOneBed",
     "path":"ThereWasOnlyOneBed.yyp",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"oParent_Character",
+    "path":"objects/oParent_Character/oParent_Character.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
