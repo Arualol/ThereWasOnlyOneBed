@@ -34,6 +34,7 @@ global.topics[$ "Chose Yes"] = [
 	TEXT("Yeah!!!"),
 	
 	GOTO("End")
+	
 		
 ];
 
@@ -57,6 +58,5 @@ global.topics[$ "End"] = [
 
 	SPEAKER("Tamie", sP_TJoy,PORTRAIT_SIDE.RIGHT),
 	TEXT("Yeah! Best of luck!!!"),
-	room_goto(rLevelSelect)
 	
 ];
