@@ -13,7 +13,6 @@ for(var i = 0; i < CharNum; ++i){
 		break;
 	}
 	Finish = true;
-	room_goto(rCutscene1);
 }
 
 //TODO: Make a level end screen when Finish = true
