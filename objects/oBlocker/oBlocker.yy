@@ -6,8 +6,8 @@
   "name":"oBlocker",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereWasOnlyOneBed",
-    "path":"ThereWasOnlyOneBed.yyp",
+    "name":"Levels",
+    "path":"folders/Levels.yy",
   },
   "parentObjectId":null,
   "persistent":false,

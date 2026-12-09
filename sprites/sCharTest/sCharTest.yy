@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"ThereWasOnlyOneBed",
-    "path":"ThereWasOnlyOneBed.yyp",
+    "name":"Sprites",
+    "path":"folders/Characters/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

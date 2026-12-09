@@ -8,8 +8,8 @@
   "name":"oMouse",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereWasOnlyOneBed",
-    "path":"ThereWasOnlyOneBed.yyp",
+    "name":"General",
+    "path":"folders/General.yy",
   },
   "parentObjectId":null,
   "persistent":false,

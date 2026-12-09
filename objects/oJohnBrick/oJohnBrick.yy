@@ -6,8 +6,8 @@
   "name":"oJohnBrick",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereWasOnlyOneBed",
-    "path":"ThereWasOnlyOneBed.yyp",
+    "name":"Characters",
+    "path":"folders/Characters.yy",
   },
   "parentObjectId":{
     "name":"oParent_Character",
