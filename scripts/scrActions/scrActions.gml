@@ -3,6 +3,7 @@
 #macro CHOICE new scrChoiceAction
 #macro OPTION new scrOptionAction
 #macro GOTO new scrGotoAction
+#macro GOTOROOM new scrGotoRoom
 
 function scrDialogueAction() constructor{
 	act = function() {};	
@@ -68,5 +69,14 @@ function scrGotoAction(_topic): scrDialogueAction() constructor {
 	
 	act = function(textbox) {
 		textbox.setTopic(topic);	
+	}
+}
+
+//Go to a specified room
+function scrGotoRoom(_room): scrDialogueAction() constructor {
+	targetroom = _room;
+	
+	act = function(textbox) {
+		room_goto(targetroom);
 	}
 }

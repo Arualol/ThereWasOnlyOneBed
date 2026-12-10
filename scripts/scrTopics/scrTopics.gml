@@ -59,4 +59,6 @@ global.topics[$ "End"] = [
 	SPEAKER("Tamie", sP_TJoy,PORTRAIT_SIDE.RIGHT),
 	TEXT("Yeah! Best of luck!!!"),
 	
+	GOTOROOM(rLevelSelect),
+	
 ];
