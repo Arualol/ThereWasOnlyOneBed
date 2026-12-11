@@ -11,10 +11,13 @@ for(var i = 0; i < CharNum; ++i){
 		break;
 	}
 	Finish = true;
-	room_goto(rCutscene1);
 }
 
 //TODO: Make a level end screen when Finish = true
 //Level complete
 //Continue
 //Type of thing.
+
+if (Finish = true && !instance_exists(oContinueButton)){
+	instance_create_layer(x,y,"Mouse",oContinueButton);
+}

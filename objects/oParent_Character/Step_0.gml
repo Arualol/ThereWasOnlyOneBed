@@ -44,7 +44,9 @@ x = round(x/TileSize)*TileSize;
 y = round(y/TileSize)*TileSize;
 
 //Placement
-if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)){
+if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
+	&& (instance_number(oFree) > 0)
+	){
 	Placed = true;
 	isClicked = false;
 }

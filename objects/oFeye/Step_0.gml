@@ -48,6 +48,7 @@ if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile
 	&& !place_meeting(x+1,y,oGideon) && !place_meeting(x-1,y,oGideon) && !place_meeting(x,y+1,oGideon) && !place_meeting(x,y-1,oGideon)
 	&& !place_meeting(x+1,y,oEverdeen) && !place_meeting(x-1,y,oEverdeen) && !place_meeting(x,y+1,oEverdeen) && !place_meeting(x,y-1,oEverdeen)
 	&& !place_meeting(x+1,y,oTHEWizard) && !place_meeting(x-1,y,oTHEWizard) && !place_meeting(x,y+1,oTHEWizard) && !place_meeting(x,y-1,oTHEWizard)
+	&& (instance_number(oFree) > 0)
 	){
 	Placed = true;
 	isClicked = false;

@@ -45,8 +45,13 @@ y = round(y/TileSize)*TileSize;
 
 //Placement
 if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
-	&& (place_meeting(x+1,y,oFree) || place_meeting(x-1,y,oFree) || place_meeting(x,y+1,oFree) || place_meeting(x,y-1,oFree))
+	&& (instance_number(oFree) > 0)
 	){
 	Placed = true;
 	isClicked = false;
+}
+
+//Have oRazorOut when outside the bed.
+if (!place_meeting(x,y,oTile) && !place_meeting(x,y,oRazorOut)){
+	instance_create_layer(x-64,y-64,"Mouse",oRazorOut);	
 }

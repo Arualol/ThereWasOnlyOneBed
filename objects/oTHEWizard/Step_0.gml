@@ -47,7 +47,7 @@ y = round(y/TileSize)*TileSize;
 if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
 	&& !place_meeting(x+1,y,oFeye) && !place_meeting(x-1,y,oFeye) && !place_meeting(x,y+1,oFeye) && !place_meeting(x,y-1,oFeye)
 	&& !place_meeting(x+1,y,oEverdeen) && !place_meeting(x-1,y,oEverdeen) && !place_meeting(x,y+1,oEverdeen) && !place_meeting(x,y-1,oEverdeen)
-	
+	&& (instance_number(oFree) > 0)
 	){
 	Placed = true;
 	isClicked = false;
