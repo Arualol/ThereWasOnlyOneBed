@@ -1,6 +1,8 @@
 //If not placed.
 if (!Placed){
 	image_alpha = 0.5;
+	var amt = oSlider.percentage / 100;
+	y = lerp(maxHeight, minHeight, amt);
 }
 
 if (Placed){
@@ -16,6 +18,8 @@ if (mouse_check_button_pressed(mb_left) && place_meeting(x,y,oMouse)){
 //Check if released.
 if(mouse_check_button_released(mb_left)){
 	isClicked = false;
+	x = round(x/TileSize)*TileSize;
+	y = round(y/TileSize)*TileSize;
 	
 	if(Placed = false){
 		x = startingX;
@@ -39,14 +43,16 @@ else if(isClicked && mouse_wheel_down()){
 }
 
 
-//Move in increments of tile size.
-x = round(x/TileSize)*TileSize;
-y = round(y/TileSize)*TileSize;
-
 //Placement
 if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
 	&& (instance_number(oFree) > 0)
 	){
+	x = round(x/TileSize)*TileSize;
+	y = round(y/TileSize)*TileSize;
 	Placed = true;
 	isClicked = false;
 }
+
+
+x = round(x/TileSize)*TileSize;
+y = round(y/TileSize)*TileSize;
