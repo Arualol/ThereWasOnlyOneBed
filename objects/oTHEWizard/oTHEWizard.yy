@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sTHEWIzard",
+    "path":"sprites/sTHEWIzard/sTHEWIzard.yy",
+  },
+  "spriteMaskId":{
     "name":"sTHEWizardHitbox",
     "path":"sprites/sTHEWizardHitbox/sTHEWizardHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

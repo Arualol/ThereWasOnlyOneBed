@@ -42,13 +42,14 @@ else if(isClicked && mouse_wheel_down()){
 	image_angle -= 90;	
 }
 
+//Tile Snapping
+x = round(x/TileSize)*TileSize;
+y = round(y/TileSize)*TileSize;
 
 //Placement
 if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
 	&& (instance_number(oFree) > 0)
 	){
-	x = round(x/TileSize)*TileSize;
-	y = round(y/TileSize)*TileSize;
 	Placed = true;
 	isClicked = false;
 }
@@ -57,6 +58,3 @@ if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile
 if (!place_meeting(x,y,oTile) && !place_meeting(x,y,oRazorOut)){
 	instance_create_layer(x-64,y-64,"Mouse",oRazorOut);	
 }
-
-x = round(x/TileSize)*TileSize;
-y = round(y/TileSize)*TileSize;

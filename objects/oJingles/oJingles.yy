@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sJingles",
+    "path":"sprites/sJingles/sJingles.yy",
+  },
+  "spriteMaskId":{
     "name":"sJinglesHitbox",
     "path":"sprites/sJinglesHitbox/sJinglesHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

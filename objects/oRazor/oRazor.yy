@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sRazor",
+    "path":"sprites/sRazor/sRazor.yy",
+  },
+  "spriteMaskId":{
     "name":"sRazorHitbox",
     "path":"sprites/sRazorHitbox/sRazorHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

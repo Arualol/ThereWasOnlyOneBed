@@ -11,8 +11,8 @@
   "name":"oSlider",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereWasOnlyOneBed",
-    "path":"ThereWasOnlyOneBed.yyp",
+    "name":"Slider",
+    "path":"folders/Slider.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sFeye",
+    "path":"sprites/sFeye/sFeye.yy",
+  },
+  "spriteMaskId":{
     "name":"sFeyeHitbox",
     "path":"sprites/sFeyeHitbox/sFeyeHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

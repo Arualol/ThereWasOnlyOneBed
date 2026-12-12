@@ -33,9 +33,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sEverdeen",
+    "path":"sprites/sEverdeen/sEverdeen.yy",
+  },
+  "spriteMaskId":{
     "name":"sEverdeenHitbox",
     "path":"sprites/sEverdeenHitbox/sEverdeenHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"ThereWasOnlyOneBed",
-    "path":"ThereWasOnlyOneBed.yyp",
+    "name":"Slider",
+    "path":"folders/Slider.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

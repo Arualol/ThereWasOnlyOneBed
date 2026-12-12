@@ -31,9 +31,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sJohn",
+    "path":"sprites/sJohn/sJohn.yy",
+  },
+  "spriteMaskId":{
     "name":"sJohnHitbox",
     "path":"sprites/sJohnHitbox/sJohnHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

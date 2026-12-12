@@ -31,9 +31,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sGnomes",
+    "path":"sprites/sGnomes/sGnomes.yy",
+  },
+  "spriteMaskId":{
     "name":"sGnomesHitbox",
     "path":"sprites/sGnomesHitbox/sGnomesHitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

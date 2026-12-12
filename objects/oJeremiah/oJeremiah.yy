@@ -36,6 +36,9 @@
     "name":"sJeremiah",
     "path":"sprites/sJeremiah/sJeremiah.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"sJeremiahHitbox",
+    "path":"sprites/sJeremiahHitbox/sJeremiahHitbox.yy",
+  },
   "visible":true,
 }
