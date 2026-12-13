@@ -2,5 +2,5 @@
 event_inherited();
 
 if (place_meeting(x, y, oMouse) && keyboard_check(ord("I"))) {
-	draw_sprite(Sprite43, 0, oMouse.x - sprite_get_width(Sprite43), oMouse.y);
+	draw_sprite(sGnomesInfo, 0, oMouse.x - sprite_get_width(sGnomesInfo), oMouse.y);
 }

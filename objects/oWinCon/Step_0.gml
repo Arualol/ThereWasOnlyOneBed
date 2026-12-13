@@ -13,6 +13,8 @@ for(var i = 0; i < CharNum; ++i){
 		break;
 	}
 	room_goto(nextroom);
+	audio_stop_all();
+	audio_play_sound(sdTitle, 1, true);
 }
 
 //TODO: Make a level end screen when Finish = true

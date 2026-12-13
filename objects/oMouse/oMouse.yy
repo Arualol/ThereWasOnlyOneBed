@@ -34,5 +34,5 @@
     "path":"sprites/sMouse/sMouse.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

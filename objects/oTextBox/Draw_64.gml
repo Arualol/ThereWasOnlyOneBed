@@ -1,5 +1,4 @@
-//Draw the box.
-draw_sprite_stretched(sprite_index,0,x,y,width,height);
+
 
 var draw_text_x = x;
 var draw_text_y = y;
@@ -10,22 +9,24 @@ var finished = text_progress == text_length; //Is text finished (for animation a
 //Portrait
 if (sprite_exists(portrait_sprite)){
 	//Shrink the text width by the width the portrait will take up
-	draw_text_width -= portrait_width + portrait_x + padding;
+	draw_text_width -= 0;//portrait_width + portrait_x + padding;
 	
-	var draw_portrait_x = x + portrait_x;
-	var draw_portrait_y = y + portrait_y;
+	var draw_portrait_x = x;// + portrait_x;
+	var draw_portrait_y = y;// + portrait_y;
 	var draw_portrait_xscale = 1;
 	
 	//What side is the portrait on?
 	if (portrait_side == PORTRAIT_SIDE.LEFT){
 		//Shift the text over when portrait is on the left.
-		draw_text_x += portrait_width + portrait_x + padding;
+		//draw_text_x += portrait_width + portrait_x + padding;
 	}
 	else {
 		//Shift the portrait itself to the right.
 		draw_portrait_x = x + width - portrait_width - portrait_x;
 		draw_portrait_xscale = -1; //Faces the left now.
 	}
+	
+	
 	//Draw sprite background (unused here but I'm gonna keep it just in case we ever need it)
 	//draw_sprite(backgroundsprite,0,draw_portrait_x,draw_portrait_y);
 	
@@ -37,6 +38,9 @@ if (sprite_exists(portrait_sprite)){
 	
 	draw_sprite_ext(portrait_sprite,submig,draw_portrait_x + portrait_width/2, draw_portrait_y + portrait_height/2, draw_portrait_xscale, 1,0,c_white,1);
 }
+
+//Draw the box.
+draw_sprite_stretched(sprite_index,0,x,y,width,height);
 
 //Speaker
 if (speaker_name != ""){

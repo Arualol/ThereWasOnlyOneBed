@@ -56,8 +56,8 @@ text_length = 0; //Length of the text to be typed.
 
 
 portrait_sprite = -1;
-portrait_width = sprite_get_width(sP_EHappy);
-portrait_height = sprite_get_height(sP_EHappy);
+portrait_width = 0;// sprite_get_width(sP_EHappy);
+portrait_height = 0; //sprite_get_height(sP_EHappy);
 portrait_side = PORTRAIT_SIDE.LEFT;
 
 enum PORTRAIT_SIDE {

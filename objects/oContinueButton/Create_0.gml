@@ -1,1 +1,1 @@
-CutsceneRoom = rCutscene1;
+CutsceneRoom = rDay1Start;

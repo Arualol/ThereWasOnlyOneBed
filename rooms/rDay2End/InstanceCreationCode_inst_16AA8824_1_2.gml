@@ -1,0 +1,1 @@
+scrStartDialogue("Day2End");

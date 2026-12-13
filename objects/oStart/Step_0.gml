@@ -1,3 +1,2 @@
-if (keyboard_check(vk_enter)) {
-	room_goto(rLevelSelect);
-}
+
+room_goto(rStart);

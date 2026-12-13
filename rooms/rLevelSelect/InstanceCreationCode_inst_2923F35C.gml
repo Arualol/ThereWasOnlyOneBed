@@ -1,1 +1,2 @@
-TargetRoom = rNight08;
+TargetRoom = rDay8Start;
+sprite_index = s8;

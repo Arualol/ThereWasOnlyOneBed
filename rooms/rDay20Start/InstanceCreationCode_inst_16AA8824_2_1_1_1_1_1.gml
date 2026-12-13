@@ -1,0 +1,1 @@
+scrStartDialogue("Day20Start");

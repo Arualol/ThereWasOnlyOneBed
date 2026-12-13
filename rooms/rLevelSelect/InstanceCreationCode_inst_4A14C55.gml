@@ -1,1 +1,2 @@
-TargetRoom = rNight01;
+TargetRoom = rPrologue;
+sprite_index = s1;

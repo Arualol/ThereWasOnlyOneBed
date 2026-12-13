@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"oBlocker",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"oBlocker",
   "overriddenProperties":[],
@@ -31,6 +33,9 @@
     "name":"sBlocker",
     "path":"sprites/sBlocker/sBlocker.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"sBlocker",
+    "path":"sprites/sBlocker/sBlocker.yy",
+  },
   "visible":true,
 }
