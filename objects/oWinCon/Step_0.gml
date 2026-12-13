@@ -1,3 +1,5 @@
+CharNum = instance_number(oParent_Character);
+
 //Loop through all characters. If all placed, Set Finish to true.
 for(var i = 0; i < CharNum; ++i){
 	character = instance_find(oParent_Character,i);
