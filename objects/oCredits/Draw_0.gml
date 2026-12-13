@@ -1,0 +1,50 @@
+draw_set_font(fCandara)
+draw_text(x,y,"There Was Only One Bed")
+draw_set_font(fCandara)
+draw_text(x,y+50,"A game by Rat's Inn Studios")
+draw_text(x,y+100,"The MFG Gambler's Jam")
+
+draw_set_font(fCandara)
+draw_text(x,y+150,"Narrative Director & Writer")
+draw_set_font(fCandara)
+draw_text(x,y+200,"nonsensehz")
+
+draw_set_font(fCandara)
+draw_text(x,y+250,"UI and Background art")
+draw_set_font(fCandara)
+draw_text(x,y+300,"Notsobright")
+
+draw_set_font(fCandara)
+draw_text(x,y+350,"Character Art")
+draw_set_font(fCandara)
+draw_text(x,y+400,"nonsensehz")
+
+draw_set_font(fCandara)
+draw_text(x,y+450,"Cutscenes and Credit Background")
+draw_set_font(fCandara)
+draw_text(x,y+500,"Sillyjheese")
+
+draw_set_font(fCandara)
+draw_text(x,y+550,"Programmers")
+draw_set_font(fCandara)
+draw_text(x,y+600,"Arua & spuddle/dunnowhatnametouse")
+
+draw_set_font(fCandara)
+draw_text(x,y+650,"Music")
+draw_set_font(fCandara)
+draw_text(x,y+750,"Keisha's Narrative")
+
+draw_set_font(fCandara)
+draw_text(x,y+800,"SFX")
+draw_set_font(fCandara)
+draw_text(x,y+850,"spuddle")
+
+draw_set_font(fCandara)
+draw_text(x,y+900,"Dialogue system tutorial")
+draw_set_font(fCandara)
+draw_text(x,y+950,"Mimpy")
+
+draw_set_font(fCandara)
+draw_text(x,y+1000,"Thank you for playing")
+draw_set_font(fCandara)
+draw_text(x,y+1050,"Take care of yourself (we definitely didn't while making this)")

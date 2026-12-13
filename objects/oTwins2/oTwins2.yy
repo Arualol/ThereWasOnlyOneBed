@@ -1,7 +1,10 @@
 {
   "$GMObject":"",
   "%Name":"oTwins2",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"oTwins2",
   "overriddenProperties":[],
@@ -31,9 +34,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
+    "name":"sTwins2",
+    "path":"sprites/sTwins2/sTwins2.yy",
+  },
+  "spriteMaskId":{
     "name":"sTwins2Hitbox",
     "path":"sprites/sTwins2Hitbox/sTwins2Hitbox.yy",
   },
-  "spriteMaskId":null,
   "visible":true,
 }

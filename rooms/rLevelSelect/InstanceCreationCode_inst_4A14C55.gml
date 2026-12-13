@@ -1,1 +1,1 @@
-TargetRoom = rNight20;
+TargetRoom = rNight01;
