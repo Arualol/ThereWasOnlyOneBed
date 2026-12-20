@@ -218,6 +218,7 @@
     {"id":{"name":"sTHEWIzard","path":"sprites/sTHEWIzard/sTHEWIzard.yy",},},
     {"id":{"name":"sTHEWizardHitbox","path":"sprites/sTHEWizardHitbox/sTHEWizardHitbox.yy",},},
     {"id":{"name":"sTHEWizardInfo","path":"sprites/sTHEWizardInfo/sTHEWizardInfo.yy",},},
+    {"id":{"name":"sTile_Outline","path":"sprites/sTile_Outline/sTile_Outline.yy",},},
     {"id":{"name":"sTile","path":"sprites/sTile/sTile.yy",},},
     {"id":{"name":"sTitleScreen","path":"sprites/sTitleScreen/sTitleScreen.yy",},},
     {"id":{"name":"sTwins1","path":"sprites/sTwins1/sTwins1.yy",},},

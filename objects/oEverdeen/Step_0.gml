@@ -46,12 +46,21 @@ else if(isClicked && mouse_wheel_down()){
 x = round(x/TileSize)*TileSize;
 y = round(y/TileSize)*TileSize;
 
-//Placement
-if (mouse_check_button_pressed(mb_right) && isClicked && place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
+///Placement
+//Can place
+if (place_meeting(x,y,oTile) && !place_meeting(x,y,oBlocker) && !place_meeting(x,y,oParent_Character)
 	&& !place_meeting(x+1,y,oFeye) && !place_meeting(x-1,y,oFeye) && !place_meeting(x,y+1,oFeye) && !place_meeting(x,y-1,oFeye)
 	&& !place_meeting(x+1,y,oTHEWizard) && !place_meeting(x-1,y,oTHEWizard) && !place_meeting(x,y+1,oTHEWizard) && !place_meeting(x,y-1,oTHEWizard)
 	&& (instance_number(oFree) > 0)
 	){
+	CanPlace = true;
+}
+else {
+	CanPlace = false;	
+}
+
+//Place
+if (mouse_check_button_pressed(mb_right) && isClicked && CanPlace){
 	Placed = true;
 	isClicked = false;
 }
