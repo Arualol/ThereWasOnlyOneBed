@@ -1,4 +1,4 @@
-draw_sprite_ext(sprite_index,1,x,y,HoverScale,HoverScale,0,c_white,image_alpha);
+draw_sprite_ext(sprite_index,1,x,y,HoverScale,HoverScale,image_angle,c_white,image_alpha);
 
 if (!isClicked){
 	HoverScale = 1;
